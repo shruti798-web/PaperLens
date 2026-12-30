@@ -1,0 +1,23 @@
+
+# API keys
+.env
+.streamlit/secrets.toml
+
+# Python environments
+env/
+env312/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploaded documents
+*.pdf
+
+# Vector database
+faiss_index/
+
+# System files
+.DS_Store
